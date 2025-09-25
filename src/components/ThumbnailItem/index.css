@@ -1,0 +1,19 @@
+.thumbnails-container {
+  display: flex;
+}
+ul {
+  list-style-type: none;
+}
+.thumbnail-image {
+  opacity: 0.4;
+}
+
+.active-thumbnail .thumbnail-image {
+  opacity: 1;
+}
+.thumbnail-button {
+  border: none;
+  outline: none;
+  background: transparent;
+  margin: 10px;
+}
